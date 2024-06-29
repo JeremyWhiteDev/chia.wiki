@@ -1,1 +1,1 @@
-Welcome to the chia wiki!
+# Welcome to the chia wiki!
